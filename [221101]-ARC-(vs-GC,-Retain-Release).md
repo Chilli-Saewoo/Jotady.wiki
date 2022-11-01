@@ -5,3 +5,5 @@
 [ARC vs GC (2)](https://hyunsikwon.github.io/swift/Swift-ARC-03/)
 
 [야곰 ARC](https://tdcian.tistory.com/173)
+
+[ARC는 GC가 아니다!](https://wingsnote.com/32)
