@@ -10,3 +10,5 @@
 [야곰 ARC](https://tdcian.tistory.com/173)
 
 [ARC는 GC가 아니다!](https://wingsnote.com/32)
+
+[MRR(MRC)란 무엇일까?](https://mildwhale.tistory.com/27)
