@@ -1,5 +1,8 @@
 ## 참고자료
 
+[ARC 기초](https://babbab2.tistory.com/26)
+
+
 [ARC vs GC](https://sihyungyou.github.io/iOS-GC-vs-ARC/)
 
 [ARC vs GC (2)](https://hyunsikwon.github.io/swift/Swift-ARC-03/)
