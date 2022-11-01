@@ -12,3 +12,5 @@
 [ARC는 GC가 아니다!](https://wingsnote.com/32)
 
 [MRR(MRC)란 무엇일까?](https://mildwhale.tistory.com/27)
+
+[WWDC2021 ARC in Swift: Basics and beyond](https://developer.apple.com/videos/play/wwdc2021/10216/)
